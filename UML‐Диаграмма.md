@@ -83,7 +83,7 @@ sequenceDiagram
     UI->>Timer: Stop()
 ```
 
-### 5. Sequence of operation of the countdown timer
+## 5. Sequence of operation of the countdown timer
 ```mermaid
 
 sequenceDiagram
